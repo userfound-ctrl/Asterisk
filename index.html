@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#eeeae4">
+<title>asterisk — a publication for the curious</title>
+<meta name="description" content="Asterisk is an independent science and culture publication for people who can't leave a question alone.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600&family=DM+Mono&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="home">
+<div class="topline"><span data-site="toplineLeft">Independent science &amp; culture journal</span><span data-site="toplineRight">Vol. 01 — Curiosity, uninterrupted</span></div>
+<nav class="nav"><a class="brand" href="#top" data-site="brandName">asterisk✳</a><div class="navlinks" id="navlinks"><a href="#reading">Read</a><a href="#appendix">Appendix</a><a href="#about">About</a><a href="#frequency">Frequency</a><a href="#letters">Letters</a></div><div class="navright"><button class="pill" id="dashBtn" hidden>Owner Studio</button><button class="pill" id="loginBtn">Desk Login</button><button class="circle" id="searchBtn">⌕</button><button class="circle" id="themeBtn">◐</button><button class="circle menu" id="menuBtn">☰</button></div></nav>
+<main>
+<section class="hero wrap reveal" id="top"><div class="kicker mono"><span>For the curious / Since always</span><span>Science, without the straightjacket ↘</span></div><h1>STAY <em>curious.</em></h1><div class="visual"><img id="heroImg" src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1800&q=85" alt="Cosmos"><div class="stamp" id="heroStamp">THINK BEYOND THE OBVIOUS ✳</div><div class="caption"><span id="heroCaption">The universe is stranger than the stories we tell about it.</span><small>Asterisk — a publication for the gloriously curious</small></div></div></section>
+<section class="intro wrap reveal" id="about"><h2 id="introHead">A little science. A little wonder. <em>A lot of questions.</em></h2><div><p id="introCopy">Asterisk is an independent science publication for people who can't leave a question alone. We move from the microscopic to the cosmic, from the classroom to the culture around us — making room for deep dives, strange ideas and the occasional wonderfully unnecessary fact.</p><a class="textlink" href="#appendix">Get to know the asterisk ↗</a></div></section>
+<section class="wrap" id="reading"><div class="sectionhead"><h2>Freshly<br>observed.</h2><p>New thoughts from the edge of what we know.</p></div><div class="featured" id="featured"></div><div class="sectionhead"><h2>The reading<br>room.</h2><p>Click any essay to open its dedicated page.</p></div><div class="filters" id="filters"><button class="filter active" data-filter="all">Everything</button><button class="filter" data-filter="neuroscience">Neuroscience</button><button class="filter" data-filter="physics">Physics</button><button class="filter" data-filter="mathematics">Mathematics</button><button class="filter" data-filter="culture">Science × Culture</button></div><div class="grid" id="stories"></div></section>
+<section class="manifesto reveal"><div class="inner wrap"><div class="mono">Asterisk / In brief<br>Est. in curiosity</div><div><h2>Not just<br>another science<br><em>website.</em></h2><p id="manifestoCopy">We think science belongs everywhere — in the studio, in the cinema, in the classroom, in the group chat at 2 a.m. Asterisk makes space for the complicated and the curious, the rigorous and the ridiculous. Come for a question. Stay because you found twelve more.</p></div></div></section>
+<section class="appendix wrap reveal" id="appendix"><div class="appendixhead"><h2>The <em>Appendix.</em></h2><p>For when an article sends you down a rabbit hole. A growing library of concepts, explainers and interactive explorations — the science behind the story, without the classroom dust.</p></div><div class="appendixgrid"><a class="appendixcard reveal" href="#essay/life" onclick="openEssay('life');return false"><span class="symbol">∿</span><div><span class="mono">01 / Biology</span><h3>Inside the muscle</h3><p>From fibres to filaments: explore the machinery behind movement.</p></div><span class="mono">Explore concept ↗</span></a><a class="appendixcard reveal" href="#essay/brain" onclick="openEssay('brain');return false"><span class="symbol">⌁</span><div><span class="mono">02 / Neuroscience</span><h3>The thinking brain</h3><p>Neurons, networks and the electrical language of the mind.</p></div><span class="mono">Explore concept ↗</span></a><a class="appendixcard reveal" href="#essay/time" onclick="openEssay('time');return false"><span class="symbol">∞</span><div><span class="mono">03 / Physics</span><h3>Space &amp; time</h3><p>Get acquainted with the weird geometry of our universe.</p></div><span class="mono">Explore concept ↗</span></a></div></section>
+<section class="frequency" id="frequency">
+  <div class="freqgrid wrap">
+    <div class="freq-copy reveal">
+      <div class="mono">Asterisk frequency / 001</div>
+      <h2>Read with<br><em>feeling.</em></h2>
+      <p>A little soundtrack for the curious. Songs from our writing desks, our Instagram, and the playlists we think deserve a wider audience.</p>
+      <div class="tracks">
+        <div class="track"><span>01 — Intro / The xx</span><span>2:07</span></div>
+        <div class="track"><span>02 — Space Song / Beach House</span><span>5:20</span></div>
+        <div class="track"><span>03 — An Ending / Brian Eno</span><span>4:26</span></div>
+      </div>
+      <p class="mono frequency-hint">Click the record to spin the desk frequency ↗</p>
+    </div>
+    <button aria-label="Spin vinyl" aria-pressed="false" class="recordbtn" id="recordBtn" type="button">
+      <span class="record"><span class="hub"></span></span>
+    </button>
+  </div>
+</section>
+<section class="newsletter wrap" id="letters"><div><div class="mono">Letters from the curious / Every other month</div><h2>Good questions.<br><em>In your inbox.</em></h2><p>A bi-monthly dispatch with new writing, conversations with people who know things, and a little extra from the Appendix.</p></div><form class="signup" id="signup"><input type="email" placeholder="Your email address" required><button>Count me in ↗</button></form></section>
+</main><section class="community wrap reveal" id="community">
+  <div class="community-head">
+    <div>
+      <div class="mono muted">The curious, together</div>
+      <h2>Your reading life.</h2>
+    </div>
+    <p>Save what stays with you.<br>Leave a thought. Keep exploring.</p>
+  </div>
+  <div class="account-panel">
+    <div class="account-grid">
+      <div>
+        <div class="mono muted">Editorial &amp; member access</div>
+        <h3>Come on in.</h3>
+        <p class="account-note">Sign in to your Asterisk space. Choose a reader account, publisher desk, or owner studio in this preview.</p>
+      </div>
+      <div class="account-actions">
+        <button class="pill primary" id="bottomLoginBtn" type="button">Sign in to Asterisk ↗</button>
+        <div class="account-shortcuts">
+          <button class="pill" type="button" data-role="member">Member reader</button>
+          <button class="pill" type="button" data-role="publisher">Publisher desk</button>
+          <button class="pill" type="button" data-role="owner">Owner studio</button>
+        </div>
+        <small class="mono muted">Preview access only · account authentication will be connected for launch.</small>
+      </div>
+    </div>
+  </div>
+</section><footer><div class="footertop wrap"><a class="brand" href="#top">asterisk<span class="brand-star">✳</span></a><div class="footerlinks"><a href="#reading">Read</a><a href="#appendix">Appendix</a><a href="#about">About</a><a href="#letters">Subscribe</a></div></div><div class="footerbottom wrap"><span>© 2026 Asterisk Magazine</span><span>Made of questions, by people.</span><a href="#top">Back to top ↑</a></div></footer>
+</div>
+<section id="essayView"><nav class="nav"><a class="brand" href="#top">asterisk<span class="brand-star">✳</span></a><button class="pill" id="backBtn">← Back to reading room</button></nav><article class="article"><div class="mono muted" id="essayKicker"></div><div class="mono" id="essayCategory"></div><h1 id="essayTitle"></h1><div class="essaymeta"><span id="essayAuthor"></span><span id="essayStats"></span></div><img class="cover" id="essayCover" alt=""><p class="lead" id="essaySummary"></p><div class="essaybody" id="essayBody"></div><div class="engage"><button class="pill" id="likeBtn">♡ Like</button><button class="pill" id="saveBtn">☆ Save</button><button class="pill" id="backBottom">← Back to all essays</button></div><section class="comments"><div class="mono">Reader Margin Notes (<span id="commentCount">0</span>)</div><form class="commentform" id="commentForm"><input id="commentInput" placeholder="Leave a thoughtful note…" required><button class="pill primary">Post</button></form><div id="commentList"></div></section></article></section>
+<section class="workspace" id="workspace"><div class="wrap"><header class="wshead"><div><div class="mono" id="roleLabel">Editorial Workspace</div><h2 id="wsTitle">Publishing Desk</h2></div><div><button class="pill" id="hideDesk">Minimize Desk</button> <button class="pill" id="logout">Sign Out</button></div></header><div class="tabs" id="tabs"></div><section class="panel active" id="panelEssays"><div class="stats" id="stats"></div><div class="wsgrid"><div class="box"><h3 id="editorHeading">Publish / Edit Essay</h3><form id="essayForm"><input type="hidden" id="editId"><div class="field"><label>Essay title</label><input id="titleInput" required></div><div class="field"><label>Category</label><select id="categoryInput"><option value="neuroscience">Neuroscience</option><option value="physics">Physics</option><option value="mathematics">Mathematics</option><option value="culture">Science × Culture</option></select></div><div class="field"><label>Read time</label><input id="timeInput" value="7 min read"></div><div class="field"><label>Cover image URL</label><input id="imageInput" placeholder="https://…"></div><div class="field"><label>Short summary</label><textarea id="summaryInput" required></textarea></div><div class="field"><label>Full essay paragraphs (blank line between)</label><textarea id="bodyInput" required></textarea></div><button class="pill primary">Save &amp; Publish Essay</button> <button class="pill" type="button" id="clearEditor">Clear Form</button></form></div><div class="box"><h3>Published Essays &amp; Member Engagement</h3><div id="essayList"></div></div></div></section><section class="panel" id="panelSite"><div class="wsgrid"><div class="box"><h3>Site Copy &amp; Headings</h3><form id="copyForm"><div class="field"><label>Publication brand mark</label><input id="brandInput"></div><div class="field"><label>Top bar left / right</label><input id="topLeftInput"><input id="topRightInput"></div><div class="field"><label>Hero stamp badge</label><input id="stampInput"></div><div class="field"><label>Hero headline overlay</label><input id="captionInput"></div><div class="field"><label>Intro section heading</label><input id="introHeadInput"></div><div class="field"><label>Intro paragraph</label><textarea id="introCopyInput"></textarea></div><div class="field"><label>Manifesto statement</label><textarea id="manifestoInput"></textarea></div><button class="pill primary">Apply Text Changes</button></form></div><div class="box"><h3>All Website Images (Live URL Swap)</h3><form id="imageForm"><div class="field"><label>Hero main visual URL</label><input id="heroImageInput"></div><div id="essayImageInputs"></div><button class="pill primary">Update All Images</button></form><button class="pill" id="resetBtn" style="margin-top:15px">Reset Site to Defaults</button></div></div></section></div></section>
+<div class="modal" id="loginModal"><div class="modalcard"><button class="circle close" id="closeLogin">×</button><div class="mono">Editorial &amp; Member Access</div><h2>Sign in to Asterisk</h2><p class="muted">Choose a preview role below to open the local demo workspace.</p><p><button class="pill primary" data-role="owner">Owner Access — edit the entire site</button></p><p><button class="pill" data-role="publisher">Publisher Access — Dr. Maya Lin</button></p><p><button class="pill" data-role="member">Member Reader</button></p><small class="mono muted">Preview roles only · not secure authentication</small></div></div>
+<div class="search" id="searchPanel"><button class="circle" id="closeSearch" style="float:right">×</button><div class="mono">Search the asterisk universe</div><input id="searchInput" placeholder="What are you curious about?"><div id="searchResults" class="mono muted" style="margin-top:24px">TRY: UNIVERSE · BRAIN · TIME · PATTERNS · ROCKETS</div></div><div class="toast" id="toast"></div>
+<script src="js/config.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/auth.js" defer></script>
+<script src="js/engagement.js" defer></script>
+<script src="js/desk.js" defer></script>
+</body>
+</html>
